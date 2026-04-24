@@ -1,0 +1,149 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #0f172a, #ef4444, #38bdf8);
+    color: white;
+    font-size: 18px; /* كبرنا الخط الأساسي */
+}
+
+/* Splash */
+#splash {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.splash-logo {
+    width: 500px;
+    animation: float 2s infinite ease-in-out;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0); }
+}
+
+/* Header */
+.header {
+    padding: 30px;
+}
+
+.header h1 {
+    font-size: 70px; /* كبرنا العنوان */
+    margin: 10px;
+}
+
+.header p {
+    font-size: 22px;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    width: 240px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+.card h2 {
+    font-size: 22px;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* Button */
+button {
+    margin-top: 10px;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    background: #22c55e;
+    color: white;
+    cursor: pointer;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+/* About */
+.about {
+    padding: 40px;
+    font-size: 18px;
+}
+
+.about h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 40px;
+}
+
+/* Grid */
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Boxes */
+.box {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: right;
+    direction: rtl;
+    transition: 0.3s;
+    font-size: 17px;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+}
+
+.box ul {
+    padding-right: 15px;
+    font-size: 17px;
+}
+
+/* English text */
+.en {
+    direction: ltr;
+    display: inline-block;
+    color: #38bdf8;
+    font-weight: bold;
+}
+
+/* Contact (cleaned - بدون تكرار) */
+.contact {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.contact .item {
+    background: rgba(255,255,255,0.1);
+    padding: 12px 15px;
+    border-radius: 10px;
+}
